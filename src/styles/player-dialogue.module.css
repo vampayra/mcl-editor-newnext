@@ -1,0 +1,75 @@
+.wrapper {
+  position: absolute;
+  left: 135px;
+  bottom: 0;
+  width: 520px;          
+  padding-top: 42px;
+  margin-bottom: 7px;
+  background-repeat: no-repeat;
+  background-position: left top;
+  pointer-events: none;
+}
+
+
+.box {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-style: solid;
+  border-width: 4px 0 0 4px;
+  border-radius: 25px 0 0 0;
+  padding: 5px 15px 0 37px;
+  text-align: justify;
+  pointer-events: auto;
+  width: 100%;              
+  box-sizing: border-box;
+}
+
+
+.responses {
+  list-style: upper-alpha inside;
+  padding-left: 35px;
+  margin-top: 8px;
+  width: 476px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.response {
+  font-weight: bold;
+  padding: 3px;
+  cursor: pointer;
+}
+
+.responseText {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 13px;
+}
+
+
+.player {
+  position: absolute;
+  bottom: 0;
+  left: 7px;
+  width: 175px;
+  height: 130px;
+  padding-left: 14px;
+  background: url("/assets/img/avatar-background.png") no-repeat -5px top;
+  z-index: 10;
+}
+
+
+.avatar {
+  width: 150px;
+  position: absolute;
+  bottom: 0;
+}
+
+.overlay {
+  background: url("/assets/img/avatar-overlay.png") no-repeat -5px top;
+  width: 151px;
+  height: 82px;
+  position: absolute;
+  left: 15px;
+  bottom: 0;
+}

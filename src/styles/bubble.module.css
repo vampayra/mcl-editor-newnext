@@ -1,0 +1,19 @@
+.bubble {
+  position: absolute;
+  padding: 10px;
+  border: 1px solid #888;
+  z-index: 5;
+  overflow: hidden;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 13px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(
+    to bottom,
+    #e2e2e2 0%,
+    #dbdbdb 50%,
+    #d1d1d1 51%,
+    #fefefe 100%
+  );
+  max-width: 50%;
+}

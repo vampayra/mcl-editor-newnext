@@ -1,0 +1,6 @@
+.scene-export,
+.scene-export * {
+  background-color: transparent;
+  color: black;
+  border-color: black;
+}
